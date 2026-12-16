@@ -1,0 +1,12 @@
+# Qt Creator and qmake build artifacts
+*.pro.user*
+/build*/
+Makefile*
+.qmake.stash
+/debug/
+/release/
+*.obj
+*.o
+*.exe
+moc_*.cpp
+ui_*.h
